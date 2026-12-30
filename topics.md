@@ -193,6 +193,7 @@
 ## ai 
 
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+- [yujian0815/fnmedia-ext](https://github.com/yujian0815/fnmedia-ext) - 飞牛影视在线扩展 2.0：原生搜索 AI 找片、懂片帝内置引擎、豆瓣/海量媒体库、TVBox 多引擎订阅解析、小雅/网盘、二级线路墙与实时播放诊断（fnOS FPK）
 - [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) - Network video recorder (NVR) with realtime local object detection for IP cameras
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [bojieli/greenbubbles](https://github.com/bojieli/greenbubbles) - Enable your AI agents to access your WeChat history in real time
@@ -261,7 +262,7 @@
 - [2dust/v2rayNG](https://github.com/2dust/v2rayNG) - A V2Ray client for Android, support Xray core and v2fly core
 - [flutter/flutter](https://github.com/flutter/flutter) - Flutter makes it easy and fast to build beautiful apps for mobile and beyond
 - [termux/termux-app](https://github.com/termux/termux-app) - Termux - a terminal emulator application for Android OS extendible by variety of packages.
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 
 ## animation 
 
@@ -392,7 +393,7 @@
 - [wbopan/moffee](https://github.com/wbopan/moffee) - moffee: Make Markdown Ready to Present
 - [oh-my-commit/oh-my-commit](https://github.com/oh-my-commit/oh-my-commit) - 🎨 Oh My Commit, Your Next-gen AI-powered Commit Solution.
 - [tak-bro/aicommit2](https://github.com/tak-bro/aicommit2) - A Reactive CLI that generates commit messages for Git and Jujutsu with Ollama, ChatGPT, Gemini, Claude, Mistral and other AI
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 
 ## cloud 
 
@@ -416,7 +417,7 @@
 
 ## command-line 
 
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 
 ## computer-vision 
 
@@ -516,7 +517,7 @@
 
 ## fastapi 
 
-- [yujian0815/fnmedia-ext](https://github.com/yujian0815/fnmedia-ext) - 飞牛影视在线扩展：原生搜索聚合、豆瓣/海量媒体库、TVBox 多引擎订阅解析、小雅/网盘、二级线路墙与实时播放诊断（fnOS FPK）
+- [yujian0815/fnmedia-ext](https://github.com/yujian0815/fnmedia-ext) - 飞牛影视在线扩展 2.0：原生搜索 AI 找片、懂片帝内置引擎、豆瓣/海量媒体库、TVBox 多引擎订阅解析、小雅/网盘、二级线路墙与实时播放诊断（fnOS FPK）
 - [JoeanAmier/XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) - 小红书（XiaoHongShu、RedNote）链接提取/作品采集工具
 
 ## firefox 
@@ -659,7 +660,7 @@
 
 ## kubernetes 
 
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 
 ## learning 
 
@@ -678,7 +679,7 @@
 - [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) - ALL IN ONE Hacking Tool For Hackers
 - [amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager) - A Download Manager that speeds up your downloads
 - [4gray/iptvnator](https://github.com/4gray/iptvnator) - :tv: Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more.
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 - [agalwood/Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
 
 ## llm 
@@ -726,7 +727,7 @@
 - [milanvarady/Applite](https://github.com/milanvarady/Applite) - A native macOS app store for software that isn't on the App Store, backed by Homebrew Cask
 - [4gray/iptvnator](https://github.com/4gray/iptvnator) - :tv: Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more.
 - [jaywcjlove/rightmenu-master](https://github.com/jaywcjlove/rightmenu-master) - An exceptional Finder right-click menu enhancement tool that makes your right-click menu more powerful.
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 - [agalwood/Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
 
 ## markdown 
@@ -998,7 +999,7 @@
 
 ## python 
 
-- [yujian0815/fnmedia-ext](https://github.com/yujian0815/fnmedia-ext) - 飞牛影视在线扩展：原生搜索聚合、豆瓣/海量媒体库、TVBox 多引擎订阅解析、小雅/网盘、二级线路墙与实时播放诊断（fnOS FPK）
+- [yujian0815/fnmedia-ext](https://github.com/yujian0815/fnmedia-ext) - 飞牛影视在线扩展 2.0：原生搜索 AI 找片、懂片帝内置引擎、豆瓣/海量媒体库、TVBox 多引擎订阅解析、小雅/网盘、二级线路墙与实时播放诊断（fnOS FPK）
 - [home-assistant/core](https://github.com/home-assistant/core) - :house_with_garden: Open source home automation that puts local control and privacy first.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) - Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agen
@@ -1040,7 +1041,7 @@
 - [Kuberwastaken/claurst](https://github.com/Kuberwastaken/claurst) - Agentic Coding for Builders who Ship
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 - [rust-lang/cargo](https://github.com/rust-lang/cargo) - The Rust package manager
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 
 ## security 
 
@@ -1150,7 +1151,7 @@
 
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) - OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
 - [Kuberwastaken/claurst](https://github.com/Kuberwastaken/claurst) - Agentic Coding for Builders who Ship
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 
 ## twitter 
 
@@ -1235,7 +1236,7 @@
 - [tickstep/aliyunpan](https://github.com/tickstep/aliyunpan) - 阿里云盘命令行客户端，支持JavaScript插件，支持同步备份功能。
 - [JoeanAmier/XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) - 小红书（XiaoHongShu、RedNote）链接提取/作品采集工具
 - [amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager) - A Download Manager that speeds up your downloads
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 - [agalwood/Motrix](https://github.com/agalwood/Motrix) - A full-featured download manager.
 
 ## workflow 
