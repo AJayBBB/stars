@@ -48,7 +48,7 @@
 ## Go 
 
 - [markmini1234/ARTEX-Ultra](https://github.com/markmini1234/ARTEX-Ultra) - 
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
 - [wangwanjie/gately](https://github.com/wangwanjie/gately) - Self-hosted gateway with a web UI: reverse proxy, automatic HTTPS, DDNS, NAT traversal, WAF and fail2ban-style bans in one binary.
 - [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [jwping/wxbot](https://github.com/jwping/wxbot) - PC微信Hook模块、Hook WeChat / 微信逆向、微信机器人、WeChatRobot
@@ -100,7 +100,7 @@
 - [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) - A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表
 - [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) - A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai
 - [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) - 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并
-- [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) - 97 free LLM API providers & 590+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/
+- [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) - 98 free LLM API providers & 610+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/
 - [sefinek/trusted-ips-whitelist](https://github.com/sefinek/trusted-ips-whitelist) - Collection of IP addresses used by legitimate crawlers and services: Googlebot, Bingbot, AhrefsBot, UptimeRobot, Pingdom, Cloudflare, Bunny CDN, Stripe, Shodan, FacebookBot, TelegramBot, and more.
 - [datawhalechina/easy-vibe](https://github.com/datawhalechina/easy-vibe) - 💻  Vibe Coding 101｜Your First Course For AI Product Builders.
 - [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) - Codex Dream Skin
